@@ -1,0 +1,7 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Canal Noticias" group-title="Noticias",Canal Noticias
+http://ejemplo.com/stream1.m3u8
+
+#EXTINF:-1 tvg-name="Canal Deportes" group-title="Deportes",Canal Deportes
+http://ejemplo.com/stream2.m3u8
